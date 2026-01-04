@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    border:0;
+    box-sizing: border-box;
+}
+.parent{
+
+    height:100%;
+}
+
+.head{
+    height:fit-content;
+    color:darkgoldenrod;
+    height: 100px;
+    letter-spacing: 2px;
+}
+.head h1{
+    font-size: 50px;
+    text-align: center;
+    margin-top:20px;
+}
+.our{
+    color:darkgoldenrod;
+    margin:10px;
+    margin-bottom: 30px;
+
+}
+.move{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    background-color: darkgoldenrod;
+    color:white;
+
+}
+.menu{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.menu img{
+    height:auto;
+    width:100px;
+    border-radius: 50%;
+}
+.menu a{
+       font-size: 20px;
+    text-decoration: none;
+    font-weight:bold;
+    color:darkgoldenrod;
+}
+.menu a:hover{
+    text-decoration: underline;
+}
+.fest{
+    width: 100px;;
+    height: fit-content;
+    color:darkgoldenrod;
+    text-align: center;  
+}
+.app{
+       width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.winter{
+       width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.drink{
+      width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.desert{
+      width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.order{
+    width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.location{
+      width: 100px;;
+    height: fit-content;
+    color:navy;
+    text-align: center;
+}
+.symbol{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    color:darkgoldenrod;
+    margin-top: 50px;
+    
+}
+.symbol i{
+    font-size: 200px;
+    margin-right:30px;
+
+}
+.win{
+   font-size: 30px;
+}
+.icon{
+    display: flex;
+    flex-wrap: wrap;
+    gap:30px;
+    margin-top: 50px;
+    font-size: 30px;
+    color:darkgoldenrod;
+   
+}
+.para{
+    font-family:'Times New Roman', Times, serif;
+}
+.span{
+    text-decoration: underline;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.gg{
+   text-decoration: underline;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+.link{
+    margin: auto;
+}
+.link a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.link a:hover{
+    text-decoration: underline;
+}
+@media screen and (max-width:600px){
+
+    .head h1{
+        font-size:28px;
+        text-align:center;
+        margin-top:15px;
+    }
+
+    .move{
+        font-size:14px;
+    }
+
+    .menu{
+        gap:30px;
+    }
+
+    .menu a{
+        font-size:16px;
+    }
+
+    .symbol{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .symbol i{
+        font-size:100px;
+    }
+
+    .win{
+        font-size:22px;
+        text-align:center;
+    }
+
+    .para h3{
+        font-size:16px;
+        padding:0 10px;
+        text-align:justify;
+    }
+
+    .icon{
+        font-size:20px;
+    }
+    .parent{
+        margin:10px;
+    }
+}

@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    border:0;
+    box-sizing: border-box;
+}
+.head{
+   text-align: center;
+   margin: 20px;
+   color:darkgoldenrod;
+   font-size: 30px;
+   display: flex;
+   justify-content: space-between;
+}
+.head a{
+color:darkgoldenrod;
+    font-size: 40px;
+    text-decoration: none;
+}
+.head a:hover{
+     color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+    height: 100%;
+}
+.sub{
+    display: flex;
+    font-size: 30px;
+}
+.sub img{
+    width:70px;
+    height:70px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.parent{
+    color:darkgoldenrod;
+}
+.list{
+    display: flex;
+    justify-content: space-evenly;
+    gap:50px;
+}
+.one{
+    width:300px;
+    height:fit-content;
+    text-align: center;
+    margin:10px;
+    border:5px double darkgoldenrod;
+    padding:10px;
+}
+.one img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+.button{
+    margin-top:20px;
+}
+.button a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    text-align: center;
+}
+.button a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+}
+.two{
+    width:300px;
+    height:fit-content;
+    text-align: center;
+    margin:10px;
+    border:5px double darkgoldenrod;
+    padding:10px;
+}
+.two img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+.vv{
+    margin-top:20px;
+}
+.vv a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    text-align: center;
+}
+.vv a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+}
+.three{
+    width:300px;
+    height:fit-content;
+    text-align: center;
+    margin:10px;
+    border:5px double darkgoldenrod;
+    padding:10px;
+}  
+.three img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+.cc{
+    margin-top:20px;
+}
+.cc a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    text-align: center;
+}
+.cc a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+}
+.four{
+    width:300px;
+    height:fit-content;
+    text-align: center;
+    margin:10px;
+    border:5px double darkgoldenrod;
+    padding:10px;
+}
+.four img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+.ss{
+    margin-top:20px;
+}
+.ss a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    text-align: center;
+}
+.ss a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+}
+.list2{
+    display: flex;
+    justify-content: space-evenly;
+    gap:50px;
+    margin-top: 20px;
+}
+.five{
+    width:300px;
+    height:fit-content;
+    text-align: center;
+    margin:10px;
+    border:5px double darkgoldenrod;
+    padding:10px;
+}
+.five img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+.jj{
+    margin-top:20px;
+}
+.jj a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    text-align: center;
+}
+.jj a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+}
+@media screen and (max-width: 600px) {
+    .one, .two, .three, .four, .five {
+        width: 80%;
+        margin: 10px auto;
+    }
+
+    .one img, .two img, .three img, .four img, .five img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .head {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .head h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .head a {
+        font-size: 20px;
+    }
+
+    .button a, .vv a, .cc a, .ss a, .jj a {
+        font-size: 16px;
+    }
+}

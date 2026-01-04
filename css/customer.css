@@ -1,0 +1,191 @@
+.parent{
+    color:darkgoldenrod;
+    margin:30px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    height: fit-content;
+    font-size: 20px;
+}
+.head h1{
+    font-size: 50px;
+}
+.head a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    font-size: 30px;
+    height: 100%;
+    
+}
+.head a:hover{
+    background-color: darkgoldenrod;
+    color:white;
+    transition: 0.3s;
+}
+.one{
+    font-size: 30px;
+}
+.sub{
+    margin-bottom: 10px;
+   display:flex;
+    font-family:'Times New Roman', Times, serif;
+}
+.sub img{
+height: 70px;
+    width:70px;
+    border-radius: 50%;
+    margin-right: 10px;
+
+}
+.up{
+    display: flex;
+    margin-top: 5px;
+   
+}
+.up img{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+}
+.up h2{
+    margin-left: 10px;
+
+}
+.up h3{
+    margin-left: 100px; ;
+}
+.tit{
+    width: 400px;
+    height:100%;
+    border: 5px double darkgoldenrod;
+    text-align: center;
+    padding:20px ;
+    display: flex;
+    flex-wrap: wrap;
+}
+.upp{
+    display: flex;
+    margin-top: 5px;
+   
+}
+.upp img{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+}
+.upp h2{
+    margin-left: 5px;
+
+}
+.upp h3{
+    margin-left: 100px; ;
+}
+.titt{
+     width: 400px;
+    height:100%;
+    border: 5px double darkgoldenrod;
+    text-align: center;
+    margin-left:40px;   ;
+   padding-bottom: 70px;
+   padding-top: 20px;
+   padding-left: 20px;
+   padding-right: 20px;
+}
+.uppp{
+    display: flex;
+    margin-top: 5px;
+   
+}
+.uppp img{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+}
+.uppp h2{
+    margin-left: 10px;
+
+}
+.uppp h3{
+    margin-left: 100px; ;
+}
+.tittt{
+     width: 400px;
+    height:100%;
+    border: 5px double darkgoldenrod;
+    text-align: center;
+    padding:20px ;
+    margin-left:40px;
+    padding-bottom: 80px;
+   
+}
+.two{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+}
+.tit, .titt, .tittt{
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 5px double darkgoldenrod;
+    text-align: center;
+    padding: 20px;
+}
+.head{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.head h1{
+    font-size: clamp(24px, 4vw, 50px);
+}
+
+.head a{
+    font-size: clamp(18px, 3vw, 30px);
+}
+.up, .upp, .uppp{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.up h3,
+.upp h3,
+.uppp h3{
+    margin-left: auto;
+    font-size: 14px;
+}
+img{
+    max-width:100%;
+    height:auto;
+    object-fit: cover;
+}
+
+@media (max-width:768px){
+
+    .parent{
+        margin: 15px;
+    }
+
+    .head{
+        justify-content: center;
+        text-align: center;
+    }
+
+    .sub{
+        justify-content: center;
+        text-align: center;
+    }
+
+    .one{
+        font-size: 22px;
+        text-align: center;
+    }
+}

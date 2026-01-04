@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    border:0;
+    box-sizing: border-box;
+}
+.parent{
+    color:darkgoldenrod;
+}
+.head{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.head a{
+    color:darkgoldenrod;
+    font-size: 40px;
+    text-decoration: none;
+}
+.head a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+    height: 100%;
+
+}
+.sub{
+    font-size: 30px;
+    margin-bottom: 10px;
+    display: flex;
+    font-family:'Times New Roman', Times, serif;
+}
+.sub img{
+    height: 70px;
+    width:70px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.mar{
+    font-size: 20px;
+}
+.one{
+    margin-top: 20px;
+    padding:10px;
+    border:5px double darkgoldenrod;
+}
+.one:hover{
+    color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+}
+.oo{
+    display: flex;
+    flex-direction:column;
+    margin-bottom: 20px;
+}
+.oo h1{
+    margin-bottom: 20px;
+}
+.two{
+    margin-top: 20px;
+    padding:10px;
+    border:5px double darkgoldenrod;
+}
+.two:hover{
+    color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+}
+.tt{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+
+}
+.tt h1{
+    margin-bottom: 20px;
+}
+.three{
+    margin-top: 20px;
+    padding:10px;
+    border: 5px double darkgoldenrod;
+}
+.three:hover{
+    color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+}
+.hh{
+    display:flex;
+    flex-direction:column;
+    margin-bottom: 20px;
+}
+.hh h1{
+    margin-bottom: 20px;
+}
+@media screen and (max-width: 480px) {
+    .head h1 {
+        font-size: 28px;
+    }
+    .head a {
+        font-size: 24px;
+    }
+    .sub img {
+        height: 40px;
+        width: 40px;
+    }
+    .sub h1 {
+        font-size: 20px;
+    }
+    .one, .two, .three {
+        padding: 5px;
+        border-width: 3px;
+    }
+    .one h1, .two h1, .three h1 {
+        font-size: 20px;
+    }
+    .one h2, .two h2, .three h2 {
+        font-size: 16px;
+    }
+    .parent{
+        margin:15px;
+    }
+}

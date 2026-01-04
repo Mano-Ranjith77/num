@@ -1,0 +1,226 @@
+*{
+    margin:0;
+    border:0;
+    box-sizing: border-box;
+}
+.parent{
+    color:darkgoldenrod;
+    margin:20px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.head h1{
+    font-size: 50px;
+}
+.head h1 a{
+    color:darkgoldenrod;
+    text-decoration: none;
+    font-size: 30px;
+}
+.head h1 a:hover{
+    text-decoration: double;
+    color:white;
+    background-color: darkgoldenrod;
+    transition: 0.3s;
+}
+.sub{
+    display: flex;
+    flex-wrap: wrap;
+    gap:100px;
+}
+.one{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.one img{
+    width: 200px;
+    height: 200px;
+}
+.button a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.button a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.two{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.two img{
+    width: 200px;
+    height: 200px;
+}
+.radio a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.radio a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.three{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.three img{
+    width: 200px;
+    height: 200px;
+}
+.check a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.check a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.four{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.four img{
+    width: 200px;
+    height: 200px;
+}
+.vibe a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.vibe a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.five{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.five img{
+    width: 200px;
+    height: 200px;
+}
+.cool a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.cool a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.six{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.six img{
+    width: 200px;
+    height: 200px;
+}
+.hot a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.hot a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.seven{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.seven img{
+    width: 200px;
+    height: 200px;
+}
+.tire a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.tire a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+.eight{
+    width:fit-content;
+    height:fit-content;
+    padding:10px;
+    text-align: center;
+    border:5px double darkgoldenrod;
+}
+.eight img{
+    width: 200px;
+    height: 200px;
+}
+.flat a{
+    font-size: 20px;
+    text-decoration: none;
+    color:darkgoldenrod;
+}
+.flat a:hover{
+    color:white;
+    background-color: darkgoldenrod;
+}
+@media (max-width: 768px) {
+    .head {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .head h1 {
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+    .head h1 a {
+        font-size: 25px;
+    }
+    .sub {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    .one, .two, .three, .four, .five, .six, .seven, .eight {
+        width: 90%;
+        padding: 8px;
+    }
+    .one img, .two img, .three img, .four img, .five img, .six img, .seven img, .eight img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+    .button a, .radio a, .check a, .vibe a, .cool a, .hot a, .tire a, .flat a {
+        font-size: 16px;
+        display: inline-block;
+        margin: 5px 0;
+    }
+}
